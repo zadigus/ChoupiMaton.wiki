@@ -7,5 +7,5 @@
 3. Install the vmware tools (VM's VM menu -> Reinstall VMware Tools...)
 4. Upgrade to OSX Sierra from the AppStore
 5. Install Xcode from the AppStore
-6. Install Qt
+6. Install [Qt](https://info.qt.io/download-qt-for-application-development)
 
